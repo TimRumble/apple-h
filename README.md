@@ -1,0 +1,1 @@
+game to avoid enemies and collect apples made with godot A lightweight, fast-paced 2D arcade game built in Godot! Control a nimble hero to collect shiny apples while dodging dangerous enemies patrolling the map. Smooth controls, dynamic scoring, and instant restarts make every run addictingly fun. Simple, retro, and endlessly replayable
